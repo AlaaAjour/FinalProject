@@ -1,0 +1,97 @@
+.notification-success-overlay {
+  position: fixed;
+  top: 70px;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #faf9f6;
+}
+
+.notification-success-close {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: #f2f2f2;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.notification-success-close:hover {
+  background: #e8e8e8;
+}
+
+.notification-success-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 640px;
+}
+
+.notification-success-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+  margin-bottom: 28px;
+  border-radius: 50%;
+  background: #06ba00;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(6, 186, 0, 0.25);
+}
+
+.notification-success-title {
+  margin: 0 0 12px;
+  font-family: "Cairo", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #06542c;
+  line-height: 140%;
+}
+
+.notification-success-subtitle {
+  margin: 0;
+  max-width: 420px;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #656262;
+  line-height: 170%;
+}
+
+@media (max-width: 767px) {
+  .notification-success-overlay {
+    top: 64px;
+    padding: 16px;
+  }
+
+  .notification-success-close {
+    top: 16px;
+    left: 16px;
+  }
+
+  .notification-success-icon-wrap {
+    width: 80px;
+    height: 80px;
+  }
+
+  .notification-success-title {
+    font-size: 26px;
+  }
+}

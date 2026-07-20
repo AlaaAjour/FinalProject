@@ -1,0 +1,402 @@
+.funding-request-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+}
+
+.funding-request-modal {
+  position: relative;
+  width: min(520px, 100%);
+  padding: 28px 28px 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.funding-request-close {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #656262;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.funding-request-close:hover {
+  background: #f2f0f0;
+}
+
+.funding-request-title {
+  margin: 0 0 24px;
+  font-family: "Cairo", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #06542c;
+  text-align: center;
+  line-height: 140%;
+}
+
+.funding-request-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.funding-input-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 11px 16px;
+  background: #f2f0f0;
+  border-radius: 10px;
+  border: 1px solid #d9d9d9;
+  text-align: right;
+  cursor: text;
+  transition: border-color 0.2s ease;
+}
+
+.funding-input-group--textarea {
+  align-items: flex-start;
+  min-height: 120px;
+  padding-top: 11px;
+}
+
+.funding-input-group:focus-within,
+.funding-input-group--filled {
+  border-color: #06542c;
+  background: #f2f0f0;
+}
+
+.funding-inline-label {
+  flex-shrink: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #bdb9b9;
+  white-space: nowrap;
+}
+
+.funding-input-group--textarea .funding-inline-label {
+  padding-top: 2px;
+}
+
+.funding-input-group--filled .funding-inline-label,
+.funding-input-group:focus-within .funding-inline-label {
+  color: #656262;
+}
+
+.funding-input-group:not(.funding-input-group--filled):not(:focus-within) .funding-input {
+  flex: 0;
+  width: 0;
+  min-width: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.funding-request-form .funding-input {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  padding: 0;
+  border: none !important;
+  border-radius: 0;
+  background: transparent !important;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 140%;
+  color: #656262;
+  outline: none;
+  box-shadow: none !important;
+  text-align: right;
+  resize: none;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.funding-request-form .funding-input:focus {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none;
+}
+
+.funding-report-section {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  min-height: 48px;
+  padding: 11px 16px;
+  background: #f2f0f0;
+  border-radius: 10px;
+  border: 1px solid #d9d9d9;
+  text-align: right;
+  transition: border-color 0.2s ease;
+}
+
+.funding-report-section--filled {
+  border-color: #06542c;
+}
+
+.funding-report-section--filled .funding-report-label {
+  color: #656262;
+}
+
+.funding-report-label {
+  flex-shrink: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #bdb9b9;
+  white-space: nowrap;
+}
+
+.funding-request-form .funding-report-upload {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  height: 145px;
+  margin-top: 0;
+  border: 1.13px dashed #656262;
+  border-radius: 13.61px;
+  background: transparent !important;
+  box-shadow: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 12px;
+  overflow: hidden;
+  transform: none;
+  filter: none;
+}
+
+.funding-report-placeholder {
+  color: #656262;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.funding-request-form .funding-report-upload:hover,
+.funding-request-form .funding-report-upload:active {
+  filter: none;
+  transform: none;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.funding-request-form .funding-report-upload--filled {
+  height: auto;
+  min-height: 56px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent !important;
+}
+
+.funding-report-file {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #eceaea;
+}
+
+.funding-report-file-icon {
+  flex-shrink: 0;
+  color: #656262;
+}
+
+.funding-report-filename {
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #656262;
+  text-align: right;
+  word-break: break-all;
+  line-height: 150%;
+}
+
+.funding-request-form .funding-submit-btn {
+  margin-top: 8px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  background: #06542c !important;
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: none !important;
+  transform: none;
+  filter: none;
+  transition: filter 0.15s ease, background 0.15s ease;
+}
+
+.funding-request-form .funding-submit-btn:hover:not(:disabled) {
+  filter: brightness(0.95);
+  box-shadow: none !important;
+  transform: none;
+}
+
+.funding-request-form .funding-submit-btn:disabled {
+  background: #f2f0f0 !important;
+  color: #bdb9b9;
+  cursor: not-allowed;
+  filter: none;
+}
+
+.funding-file-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 24px 16px 32px;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+}
+
+.funding-file-modal {
+  width: min(360px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.funding-file-modal-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.funding-file-modal-title {
+  margin: 0;
+  padding: 14px 16px;
+  text-align: center;
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #bdb9b9;
+  border-bottom: 1px solid #ececec;
+}
+
+.funding-file-option {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  background: #fff;
+  font-family: "Cairo", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #374151;
+  text-align: right;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.funding-file-option:hover {
+  background: #f9fafb;
+}
+
+.funding-file-option-icon {
+  flex-shrink: 0;
+  color: #374151;
+}
+
+.funding-file-cancel {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 16px;
+  background: #fff;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: background 0.15s ease;
+}
+
+.funding-file-cancel:hover {
+  background: #f9fafb;
+}
+
+.funding-hidden-input {
+  display: none !important;
+}
+
+@media (min-width: 768px) {
+  .funding-file-overlay {
+    align-items: center;
+    padding: 24px 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .funding-request-modal {
+    padding: 24px 20px 20px;
+  }
+
+  .funding-request-title {
+    font-size: 20px;
+  }
+
+  .funding-report-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .funding-request-form .funding-report-upload {
+    width: 100%;
+    height: 120px;
+  }
+
+  .funding-request-form .funding-report-upload--filled {
+    height: auto;
+  }
+
+  .funding-input-group:not(.funding-input-group--filled):not(:focus-within) .funding-input {
+    display: none;
+  }
+}

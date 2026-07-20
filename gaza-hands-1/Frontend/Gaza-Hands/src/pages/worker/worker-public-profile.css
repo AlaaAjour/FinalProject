@@ -1,0 +1,197 @@
+.worker-public-profile-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  direction: rtl;
+}
+
+.worker-public-profile-main {
+  padding: 70px 20px 5px;
+}
+
+.worker-public-profile-container {
+  width: min(1050px, 100%);
+  margin: 0 auto;
+}
+
+.worker-public-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 10px;
+}
+.worker-public-name{
+  color: #06542C;
+  font-family: "Cairo" , sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 14px 0 10px;
+  text-align: center;
+}
+
+.worker-public-avatar-wrapper {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 22px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #f2f0f0;
+}
+
+.worker-public-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 18px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.worker-public-job {
+  margin: 0 0 12px;
+  color: #555555;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.worker-public-rating {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 28px;
+  color: #f4c400;
+}
+
+.worker-public-info {
+  width: min(720px, 100%);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.worker-public-info-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #555555;
+  font-size: 16px;
+}
+
+.worker-public-info-item svg {
+  color: #0b5f35;
+  flex-shrink: 0;
+}
+
+.worker-public-contact-btn {
+  width: 260px;
+  min-height: 48px;
+  border: 0;
+  border-radius: 8px;
+  gap: 15px;
+  background-color: #06542C;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.worker-public-about {
+  width: min(760px, 100%);
+  margin: 50px auto 0;
+  text-align: center;
+}
+
+.worker-public-section-title,
+.worker-public-projects-title {
+  margin: 0 0 18px;
+  color: #0b5f35;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.worker-public-about-text {
+  margin: 0;
+  color: #555555;
+  font-size: 17px;
+  line-height: 2;
+  white-space: pre-wrap;
+}
+
+.worker-public-projects {
+  width: 100%;
+  max-width: 1040px;
+  margin: 55px auto 50px;
+  padding: 0 20px 5px;
+  text-align: center;
+}
+.worker-public-projects h2 {
+  margin: 0 0 38px;
+  color: #06542c;
+  font-family: "Cairo", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+}
+
+.worker-public-projects-grid {
+   display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 55px;
+  align-items: start;
+  width: 100%;
+}
+
+.worker-public-project-card {
+  width: 100%;
+  text-align: center;
+}
+.worker-public-project-card img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+.worker-public-project-card p {
+  margin: 12px 0 0;
+  color: #656262;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .worker-public-profile-main {
+    padding: 45px 16px 70px;
+  }
+
+  .worker-public-name {
+    font-size: 25px;
+  }
+
+  .worker-public-info {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .worker-public-projects-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .worker-public-project-card img {
+    height: 220px;
+  }
+
+  .worker-public-projects h2 {
+    font-size: 25px;
+  }
+}

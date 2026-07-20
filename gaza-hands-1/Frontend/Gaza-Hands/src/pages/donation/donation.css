@@ -1,0 +1,121 @@
+  .donation-hero {
+        position: relative;
+        background-image: url("../../assets/images/main-img.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 50px 20px;
+        height: 100vh;
+      }
+
+      /* طبقة تعتيم خفيفة فوق الصورة لجعل التصميم يبدو عميقاً كالفجما */
+      .donation-hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.2);
+        z-index: 1;
+      }
+
+      /* بطاقة التبرع (Donation Card) */
+      .donation-card {
+        position: relative;
+        z-index: 2; /* لتظهر فوق طبقة التعتيم */
+        background-color: #ffffff;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        width: 100%;
+        max-width: 420px;
+        text-align: center;
+      }
+
+      /* الجزء العلوي البرتقالي للبطاقة */
+      .card-header-orange {
+        background-color: #d84b20; /* اللون البرتقالي من التصميم */
+        color: #ffffff;
+        padding: 20px;
+        font-size: 1.5rem;
+        font-weight: 700;
+      }
+
+      .card-body-custom {
+        padding: 35px 25px;
+      }
+
+      /* حقل إدخال المبلغ والأيقونة */
+      .amount-input-wrapper {
+        position: relative;
+        margin-bottom: 20px;
+      }
+
+      .amount-input {
+        border: 2px solid #06542c; /* الإطار الأخضر */
+        border-radius: 10px;
+        padding: 12px 15px 12px 45px; /* مسافة إضافية من اليسار للأيقونة */
+        font-size: 1.2rem;
+        text-align: center;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .amount-input:focus {
+        border-color: rgb(22, 68, 45);
+        box-shadow: 0 0 0 0.25rem rgba(11, 94, 52, 0.25);
+      }
+
+      /* أيقونة الدولار داخل الحقل */
+      .dollar-icon {
+        position: absolute;
+        left: 40px;
+        top: 50%;
+        transform: translateY(-50%);
+        /* color: #06542C;
+        font-size: 1.2rem;
+        border: 1.5px solid #06542C;
+        border-radius: 5px;
+        padding: 2px 6px;
+        background-color: #f4fbf7; */
+      }
+
+      /* النص السفلي في البطاقة */
+      .donation-note {
+        color: #656262;
+        font-size: 0.95rem;
+        margin-bottom: 30px;
+      }
+
+      /* أزرار التحكم */
+      .btn-confirm {
+        background-color: #06542C; /* الأخضر الغامق للتأكيد */
+        color: #ffffff;
+        border-radius: 8px;
+        padding: 10px 25px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      .btn-confirm:hover {
+        background-color: #0b2116;
+        color: #ffffff;
+      }
+
+      .btn-cancel {
+        background-color: #e9ecef; /* الرمادي الفاتح للإلغاء */
+        color: #6c757d;
+        border-radius: 8px;
+        padding: 10px 25px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      .btn-cancel:hover {
+        background-color: #dee2e6;
+        color: #495057;
+      }

@@ -1,0 +1,58 @@
+.funding-success-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 420px;
+  padding: 48px 24px;
+}
+
+.funding-success-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+  margin-bottom: 28px;
+  border-radius: 50%;
+  background: #06ba00;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(6, 186, 0, 0.25);
+}
+
+.funding-success-title {
+  margin: 0 0 12px;
+  font-family: "Cairo", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #06542c;
+  line-height: 140%;
+}
+
+.funding-success-subtitle {
+  margin: 0;
+  max-width: 420px;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #656262;
+  line-height: 170%;
+}
+
+@media (max-width: 767px) {
+  .funding-success-section {
+    min-height: 320px;
+    padding: 40px 16px;
+  }
+
+  .funding-success-icon-wrap {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 24px;
+  }
+
+  .funding-success-title {
+    font-size: 26px;
+  }
+}

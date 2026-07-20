@@ -1,0 +1,597 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800&display=swap");
+body{
+  margin: 0;
+  direction: rtl;
+  font-family: "Cairo", sans-serif;
+}
+:root{
+    --main-color:#06542C;  
+}
+a,span{
+  display: inline-block;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+ul{
+  list-style-type: none;
+  padding-left: 0;
+}
+.py-8{
+  padding-block: 5rem;
+}
+.max-w-500{
+  max-width: 500px;
+}
+
+.max-w-700{
+  max-width: 500px;
+}
+.text-color{
+  color: var(--main-color);
+}
+.btn-color{
+  background-color: var(--main-color);
+  color: white;
+}
+
+
+/* Sign-in - Sign-up */ 
+main{ 
+  min-height: calc(100vh - 160px); 
+  display: grid; 
+  place-items: center; 
+  padding: 40px 16px; 
+} 
+form{ 
+  width: min(420px, 100%); 
+  display: flex; 
+  flex-direction: column; 
+  gap: 14px; 
+  background: #ffffff; 
+  padding: 28px 26px; 
+  border-radius: 14px; 
+  box-shadow: 0 12px 30px rgba(0,0,0,0.10); 
+  border: 1px solid rgba(0,0,0,0.06); 
+} 
+input{ 
+  width: 100%; 
+  padding: 12px 12px; 
+  border: 1px solid #cbd5e1; 
+  border-radius: 10px; 
+  outline: none; 
+  font-size: 15px; 
+  color: #111827; 
+  background: #f9fafb; 
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease; 
+} 
+input::placeholder{ 
+  color: #94a3b8; 
+} 
+input:focus{ 
+  background: #ffffff; 
+  border-color: var(--main-color); 
+  box-shadow: 0 0 0 4px #4e9570; 
+} 
+form button{ 
+  margin-top: 6px; 
+  padding: 12px 14px; 
+  border: none; 
+  border-radius: 10px; 
+  background-color: var(--main-color); 
+  color: #fff; 
+  font-size: 15px; 
+  font-weight: 600; 
+  cursor: pointer; 
+  transition: transform 0.08s ease, filter 0.2s ease, box-shadow 0.2s ease; 
+  box-shadow: 0 10px 18px #4e9570; 
+} 
+form button:hover{ 
+  filter: brightness(0.95); 
+} 
+form button:active{ 
+  transform: scale(0.98); 
+  box-shadow: none; 
+} 
+.account{ 
+  margin-top: 10px; 
+  font-size: 14px; 
+  text-align: center; 
+  font-weight: 400; 
+   color: #475569; 
+} 
+.account a{ 
+  color: var(--main-color); 
+  font-weight: 700; 
+  text-decoration: none; 
+  margin-left: 6px; 
+} 
+.account a:hover{ 
+  text-decoration: underline; 
+} 
+form p{ 
+  color: #1f2937; 
+} 
+
+.title-form{
+  font-weight: 700;
+  font-style: bolder;
+  font-size: 24px;
+  line-height: 100%;
+  color: #000000;
+}
+
+
+
+
+
+/* hadeel */
+
+.app {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  direction: rtl;
+}
+.Workflow-Steps-Container{
+  width: min(1180px, 100%);
+  max-width: 100%;
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+.workflow-title{
+  width: 100%;
+  max-width: 1180px;
+  min-height: 60px;
+  color: #06542C;
+  font-family: "Cairo", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 100%;
+  text-align: center;
+  margin: 0 0 60px 0;
+}
+.Steps_Grid_Wrapper{
+  width: min(1180px, 100%);
+  min-height: 200px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 48px 80px;
+  margin: 0 auto;
+  padding: 0 24px;
+  background-color: transparent;
+}
+.step-card{
+  width: 290px;
+  min-height: 187px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.Step_Number_Badge{
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  background-color: #06542C;
+  color: white;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  margin: 0 auto;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  box-sizing: border-box;
+}
+.Step_Text_Content{
+  width: 290px;
+  height: 117px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.step-card-title{
+  width: 290px;
+  height: 45px;
+  font-family: "Cairo", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 100%;
+  text-align: center;
+  margin: 0;
+  color: #06542C;
+}
+.step-card-description{
+  width: 290px;
+  height: 60px;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+  text-align: center;
+  color: #656262;
+  margin: 0;
+}
+.Testimonials_Grid_Wrapper{
+  width: min(1015px, 100%);
+  min-height: 385px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 80px auto 0 auto;
+  padding-inline: 24px;
+}
+.testimonials-title{
+  width: 100%;
+  max-width: 1015px;
+  min-height: 60px;
+  font-family: "Cairo", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  text-align: center;
+  color: #06542C;
+  margin: 0;
+}
+.Feedback_Content_Wrapper{
+  width: 100%;
+  max-width: 1015px;
+  min-height: 225px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 80px;
+  margin: 0 auto;
+}
+.feedback-text{
+  width: min(398px, 100%);
+  min-height: 225px;
+  font-family: "Cairo", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 150%;
+  text-align: center;
+  color: rgba(6, 84, 44, 0.75);
+  margin: 0;
+}
+.Reviewer_Info_Container{
+  width: min(894px, 100%);
+  min-height: 117px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 auto;
+}
+.Partners_Names_Photos_Group{
+  width: 100%;
+  max-width: 894px;
+  min-height: 81px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+}
+.Partner_Identity_Right{
+  width: 292px;
+  min-height: 81px;
+  display: flex;
+  flex-direction: row;
+  gap: 14px;
+  align-items: center;
+}
+.Partner_Avatar{
+  width: 80px;
+  height: 81px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.Partner_Details_Wrapper{
+  display: flex;
+  flex-direction: column;
+  width: 198px;
+  height: 76px;
+  gap: 8px;
+}
+.partner1-name{
+  width: 198px;
+  height: 38px;
+  font-family: "Cairo" ,sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 100%;
+  text-align: right;
+  color: #06542C;
+  margin: 0;
+}
+.partner1-role{
+width: 198px;
+  height: 30px;
+  font-family: "Cairo" ,sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #656262;
+  margin: 0;
+}
+.Partner_Identity_Left{
+  width: 255px;
+  height: 81px;
+  display: flex;
+  flex-direction: row;
+  gap: 13px;
+  align-items: center;
+}
+.partner2-name{
+  width: 162px;
+  height: 38px;
+  font-family: "Cairo" ,sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 100%;
+  color: #06542C;
+  margin: 0;
+}
+.AlAmoudi_Info_Box{
+  display: flex;
+  flex-direction: column;
+  width: 162px;
+  height: 76px;
+  gap: 8px;
+}
+.partner2-role{
+width: 162px;
+  height: 30px;
+  font-family: "Cairo" ,sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #656262;
+  margin: 0;
+}
+.Ratings_Group_Wrapper{
+  width: 774px;
+  height: 24px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+.Rating_Stars_Left{
+  width: 136px;
+  height: 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+}
+.Rating_Stars_Right{
+  width: 136px;
+  height: 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+}
+.star-icon{
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFC107;
+  font-size: 24px;
+  line-height: 1;
+}
+.Footer_Section{
+  position: relative;
+  z-index: 2200;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1442px;
+  min-height: 400px;
+  gap: 10px;
+  margin: 60px auto 0 auto;
+}
+.Footer_Body{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1442px;
+  min-height: 400px;
+  gap: 10px;
+  background-color: #06542C;
+  padding: 63px 24px 12px 24px;
+  box-sizing: border-box;
+  justify-content: space-between;
+}
+.Footer_Container{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1060px;
+  min-height: 321px;
+  gap: 72px;
+  margin: 0 auto;
+}
+.Footer_Widgets_Wrapper{
+  width: 100%;
+  max-width: 1060px;
+  min-height: 223px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.Quick_Links_Col{
+  display: flex;
+  flex-direction: column;
+  width: 112px;
+  height: 183px;
+  gap: 24px;
+}
+.footer-col-title{
+  width: 112px;
+  height: 37px;
+  font-family: "Cairo" , sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  color: #FFFFFF;
+  margin: 0;
+}
+.Quick_Links_List{
+  width: 85px;
+  min-height: 122px;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.Quick_Links_List li{
+  width: 85px;
+  height: 34px;
+  font-family: "Cairo" ,sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  color: #c5c0c0;
+  text-align: center;
+}
+.Brand_Identity_Col{
+  width: 224px;
+  min-height: 205px;
+  gap: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.logo{
+  width: 145px;
+  height: 79px;
+  display: flex;
+  flex-direction: column;
+}
+.logo-title{
+  width: 145px;
+  height: 52px;
+  font-family: "Cairo" ,sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 100%;
+  color: #FFFFFF;
+  margin: 0;
+}
+.subtitle{
+  width: 145px;
+  height: 31px;
+  font-family: "Cairo" ,sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 192%;
+  letter-spacing: 0.25em;
+  color: #c5c0c0;
+  margin: 0;
+}
+.Description{
+  width: 224px;
+  height: 102px;
+  font-family: "Cairo" ,sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  text-align: center;
+  color: #c5c0c0;
+  margin: 0;
+}
+.Contact_Social_Col{
+  width: 178px;
+  min-height: 223px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+.Contact_Details{
+  width: 178px;
+  min-height: 122px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.details{
+  width: 178px;
+  min-height: 69px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.contact-title{
+  width: 178px;
+  height: 37px;
+  font-family: "Cairo" ,sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  text-align: center;
+  color: #FFFFFF;
+  margin: 0;
+}
+.phone{
+  width: 178px;
+  height: 34px;
+  font-family: "Cairo" ,sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  text-align: center;
+  color: #D9D9D9;
+  margin: 0;
+}
+.Social_Links{
+  width: 114px;
+  min-height: 77px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.social-title{
+  width: 114px;
+  height: 37px;
+  font-family: "Cairo" ,sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  text-align: center;
+  color: #FFFFFF;
+  margin: 0;
+}
+.Social_Icons{
+  width: 114px;
+  min-height: 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+}
+.Icon{
+    width: 24px;
+  height: 24px;
+   object-fit: contain;
+}
+.footer-copyright{
+  width: 1060px;
+  height: 26px;
+  font-family: "Cairo" ,sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  text-align: center;
+  color: #D9D9D9;
+  margin: 0;
+}
+

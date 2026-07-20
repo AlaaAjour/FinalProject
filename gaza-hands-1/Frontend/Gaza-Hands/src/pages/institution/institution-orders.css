@@ -1,0 +1,33 @@
+.inst-orders-status--pending {
+  background: #4a90e2;
+  color: #fff;
+}
+
+.inst-orders-status--review {
+  background: #d4a017;
+  color: #fff;
+}
+
+.inst-orders-status--approved {
+  background: #06ba00;
+  color: #fff;
+}
+
+.inst-orders-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 220px;
+  color: #656262;
+}
+
+.inst-orders-pdf svg {
+  flex-shrink: 0;
+  color: #06542c;
+}
+
+.inst-orders-pdf span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

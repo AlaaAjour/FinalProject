@@ -1,0 +1,226 @@
+.product-form-page .product-form-main {
+  display: block;
+  min-height: calc(100vh - 160px);
+  padding: 40px 24px 72px;
+  background: #f8f9fa;
+  place-items: unset;
+}
+
+.product-form-container {
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+.product-form-title {
+  margin: 0 0 36px;
+  text-align: center;
+  font-family: "Cairo", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #374151;
+  line-height: 100%;
+}
+
+.product-form {
+  width: 100%;
+  display: block;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border: none;
+  box-shadow: none;
+  gap: 0;
+}
+
+.product-form-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 11px 16px;
+  margin-bottom: 10px;
+  background: #f2f0f0;
+  border-radius: 10px;
+  border: 1px solid #d9d9d9;
+  text-align: right;
+  transition: border-color 0.2s ease;
+  cursor: text;
+}
+
+.product-form-field--textarea {
+  align-items: flex-start;
+  min-height: 200px;
+  padding-top: 11px;
+}
+
+.product-form-field:focus-within,
+.product-form-field--filled {
+  border-color: #06542c;
+}
+
+.product-form-label {
+  flex-shrink: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #bdb9b9;
+  white-space: nowrap;
+}
+
+.product-form-field--filled .product-form-label,
+.product-form-field:focus-within .product-form-label {
+  color: #656262;
+}
+
+.product-form-field:not(.product-form-field--filled):not(:focus-within) .product-form-input {
+  flex: 0;
+  width: 0;
+  min-width: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.product-form-input {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  padding: 0;
+  border: none !important;
+  border-radius: 0;
+  background: transparent !important;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 140%;
+  color: #656262;
+  outline: none;
+  box-shadow: none !important;
+  text-align: right;
+  resize: none;
+}
+
+.product-form-input:focus {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.product-image-section {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  min-height: 48px;
+  padding: 11px 16px;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  background: #f2f0f0;
+  border-radius: 10px;
+  border: 1px solid #d9d9d9;
+}
+
+.product-image-label {
+  flex-shrink: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #bdb9b9;
+  white-space: nowrap;
+}
+
+.product-form-page .product-form .product-image-upload {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  height: 145px;
+  margin-top: 0;
+  border: 1.13px dashed #656262;
+  border-radius: 13.61px;
+  background: transparent !important;
+  box-shadow: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  overflow: hidden;
+}
+
+.product-image-placeholder {
+  color: #656262;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-form-page .product-form .product-image-upload:hover,
+.product-form-page .product-form .product-image-upload:active {
+  filter: none;
+  transform: none;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.product-image-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-form-page .product-form .product-form-save-btn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: none !important;
+  transition: filter 0.2s ease, background 0.2s ease;
+}
+
+.product-form-page .product-form .product-form-save-btn:not(:disabled) {
+  background: #06542c !important;
+  color: #fff;
+}
+
+.product-form-page .product-form .product-form-save-btn:disabled {
+  background: #f2f0f0 !important;
+  color: #bdb9b9;
+  cursor: not-allowed;
+}
+
+.product-form-not-found {
+  text-align: center;
+  font-family: "Cairo", sans-serif;
+  color: #656262;
+}
+
+.product-form-back-link {
+  display: block;
+  margin-top: 12px;
+  text-align: center;
+  font-family: "Cairo", sans-serif;
+  font-weight: 700;
+  color: #06542c;
+}
+
+@media (max-width: 767px) {
+  .product-form-title {
+    font-size: 26px;
+  }
+
+  .product-form-page .product-form .product-image-upload {
+    height: 120px;
+  }
+
+  .product-form-field:not(.product-form-field--filled):not(:focus-within) .product-form-input {
+    display: none;
+  }
+}

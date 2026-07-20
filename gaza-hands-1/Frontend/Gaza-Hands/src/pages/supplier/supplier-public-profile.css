@@ -1,0 +1,277 @@
+.supplier-public-profile-page .supplier-public-profile-main {
+  display: block;
+  min-height: calc(100vh - 160px);
+  padding: 48px 24px 80px;
+  background: #faf9f6;
+  place-items: unset;
+}
+
+.supplier-public-profile-container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.public-profile-hero {
+  margin-bottom: 40px;
+}
+
+.public-profile-brand-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.public-profile-logo-wrap {
+  flex-shrink: 0;
+  width: 136px;
+  height: 136px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f5f5f5;
+  border: 1px solid #ececec;
+}
+
+.public-profile-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.public-profile-brand-text {
+  flex: 0 1 auto;
+  min-width: 0;
+  padding-top: 6px;
+  text-align: right;
+}
+
+.public-profile-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.public-profile-company-name {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #06542c;
+  line-height: 130%;
+}
+
+.public-profile-hours-badge {
+  flex-shrink: 0;
+  padding: 7px 6px 7px 4px;
+  background: #f2f0f0;
+  border-radius: 6px;
+  font-family: "Cairo", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #06542c;
+  line-height: 140%;
+  white-space: nowrap;
+}
+
+.public-profile-tagline {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #656262;
+  line-height: 170%;
+}
+
+.public-profile-info-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 28px;
+  background: #06542c;
+  border-radius: 12px;
+}
+
+.public-profile-info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Cairo", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.public-profile-edit-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 28px;
+  border: 2px solid #06542c;
+  border-radius: 10px;
+  background: transparent;
+  color: #06542c;
+  font-family: "Cairo", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.public-profile-edit-btn:hover {
+  background: rgba(6, 84, 44, 0.08);
+  color: #06542c;
+}
+
+.public-profile-section-title {
+  margin: 0 0 14px;
+  font-family: "Cairo", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #06542c;
+  text-align: right;
+  line-height: 140%;
+}
+
+.public-profile-about {
+  margin-bottom: 48px;
+}
+
+.public-profile-about-text {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #656262;
+  line-height: 190%;
+  text-align: right;
+}
+
+.public-profile-products {
+  margin-bottom: 0;
+}
+
+.public-profile-products-title {
+  margin: 0 0 28px;
+  font-family: "Cairo", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #06542c;
+  text-align: center;
+  line-height: 140%;
+}
+
+.public-profile-products-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.public-product-card {
+  width: 300px;
+  background: #fbfbfb;
+  border-radius: 12px;
+  padding: 10px 10px 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.public-product-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.public-product-card-title {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #06542c;
+  line-height: 140%;
+}
+
+.public-product-card-desc {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #656262;
+  line-height: 140%;
+}
+
+.public-product-card-price {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4e9570;
+  line-height: 140%;
+}
+
+.supplier-public-profile-page .public-product-order-btn {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #06542c !important;
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: none !important;
+  transition: filter 0.15s ease;
+}
+
+.supplier-public-profile-page .public-product-order-btn:hover {
+  filter: brightness(0.95);
+}
+
+@media (max-width: 767px) {
+  .supplier-public-profile-page .supplier-public-profile-main {
+    padding: 32px 16px 64px;
+  }
+
+  .public-profile-brand-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .public-profile-brand-text {
+    text-align: center;
+    padding-top: 0;
+  }
+
+  .public-profile-name-row {
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .public-profile-company-name {
+    font-size: 24px;
+  }
+
+  .public-profile-info-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .public-product-card {
+    width: 100%;
+    max-width: 300px;
+  }
+}
